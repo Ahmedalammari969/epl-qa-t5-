@@ -1,0 +1,11 @@
+Category,Metric,Score,Goal
+Accuracy & Fluency,ROUGE-L,0.929144,Higher is Better
+Accuracy & Fluency,BLEU,0.858871,Higher is Better
+Accuracy & Fluency,METEOR,0.942233,Higher is Better
+Semantic Similarity,BERTScore-F1,0.988777,Higher is Better
+Strict Accuracy,Exact Match,0.263018,Higher is Better
+Length,Length Ratio,0.999305,Closer to 1.0
+Diversity,Distinct-1 (Pred),0.021521,Higher is Better
+Diversity,Distinct-2 (Pred),0.091192,Higher is Better
+Abstractiveness,Novel 1-grams,0.316609,Higher is Better
+Abstractiveness,Novel 2-grams,0.52307,Higher is Better
